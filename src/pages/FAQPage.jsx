@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will RAREDISEASE-2027 take place?",
     answer:
-      "RAREDISEASE-2027 will take place in 2027. The exact dates and venue will be announced soon.",
+      "RAREDISEASE-2027 will be held on June 29–30, 2027, in Amsterdam, Netherlands",
   },
   {
     question: "What are the highlights of RAREDISEASE-2027?",
